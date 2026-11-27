@@ -5,7 +5,9 @@
 **Identity & Access Management · Identity Security · Software Engineering**<br>
 Computer Science graduate · Greater Cleveland, Ohio
 
-[LinkedIn](https://www.linkedin.com/in/diptesh-shahi-thakuri-5642b624b/) · [Portfolio](https://portfolio-website-rosy-chi-82.vercel.app/) · [GitHub](https://github.com/dipteshhh) · [Email](mailto:dthakur@rockets.utoledo.edu)
+[LinkedIn](https://www.linkedin.com/in/diptesh-shahi-thakuri-5642b624b/) · [Portfolio](https://portfolio-website-rosy-chi-82.vercel.app/) · [GitHub](https://github.com/dipteshhh)
+
+**Email:** [dthakur@rockets.utoledo.edu](mailto:dthakur@rockets.utoledo.edu) · [Compose in Gmail](https://accounts.google.com/AccountChooser/signinchooser?continue=https%3A%2F%2Fmail.google.com%2Fmail%2F%3Fview%3Dcm%26fs%3D1%26to%3Ddthakur%2540rockets.utoledo.edu) · [Compose in Outlook](https://outlook.office.com/mail/deeplink/compose?to=dthakur%40rockets.utoledo.edu)
 
 I build software and hands-on identity governance labs. My work connects SailPoint IdentityIQ workflows, access provisioning, and database verification with a background in software development internship experience and academic research.
 
