@@ -8,7 +8,7 @@ Keep the repository public and named exactly `dipteshhh`. GitHub displays the ro
 - **IAM status:** update the README after the lab status register changes. Keep implemented, owner-reported, captured, reconstructed, and planned work distinct. Mover, Active Directory, and ISC are currently planned work.
 - **Credentials:** add earned credentials to the completed table with issuer, month/year, and an actual public verification URL when available. Keep planned credentials in the learning list. Do not substitute a generic training page for a personal credential verifier.
 - **LearnEase:** preserve sole-creator attribution for the application. Keep private research materials out of this repository. Update the ASEE manuscript status only when a later status is confirmed.
-- **Contact:** use a public professional contact address and verified profile links. Keep the address visible and provide Gmail/Outlook web compose links alongside `mailto:` so visitors can use browser email without a configured default mail app. Update the recipient in all three links if the address changes. Recheck the university email if it changes after graduation.
+- **Contact:** keep a single `Email` link immediately after `GitHub` in the top contact row. Link it to Outlook web compose with the verified public contact address as the recipient. Keep the address hidden from the displayed text and omit separate Gmail/Outlook compose links. Update the recipient if the university address changes after graduation.
 - **Banner:** edit `assets/header.svg`. Keep it self-contained, with accessible title/description, a viewBox, and no scripts, remote fonts, or external resources.
 
 ## Before committing
